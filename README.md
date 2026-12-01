@@ -2,289 +2,95 @@
 
 <div align="center">
 
-
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radmir-abraev-186b393b0/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rxritet)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abraevradmir2@gmail.com)
+[![Telegram](https://img.shields.io/badge/Telegram-171322?style=for-the-badge&logo=telegram&logoColor=BDA4EE)](https://t.me/rxritet)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-171322?style=for-the-badge&logo=linkedin&logoColor=BDA4EE)](https://www.linkedin.com/in/radmir-abraev-186b393b0/)
+[![Email](https://img.shields.io/badge/Email-171322?style=for-the-badge&logo=gmail&logoColor=BDA4EE)](mailto:abraevradmir2@gmail.com)
 
 </div>
-
-<br/>
 
 ---
 
 ## О себе
 
-Студент 2 курса из Алматы. Пишу на Go и TypeScript — в таком приоритете. Также хочу изучить Java
-Мне важно не просто написать код, а довести проект до состояния, где его можно запустить, протестировать, развернуть и поддерживать.
+Привет! Я **Радмир**, full-stack разработчик из Алматы с интересом к backend. Пишу на Go и TypeScript, создаю веб-сервисы и приложения и изучаю Java.
 
-Сейчас я:
-- Развиваюсь в FullStack-разработке с упором на backend.
-- Строю pet-projects, которые показывают не только стек, но и мышление.
-- Работаю с Go как основным языком, TypeScript на фронтенде, Java как третий стек.
-- Ищу первую коммерческую роль: internship / junior developer.
+Мне нравится разбираться в том, как устроен продукт целиком: от интерфейса и API до хранения данных и запуска приложения. В проектах стараюсь уделять внимание структуре, обработке ошибок и понятной настройке.
+
+Сейчас ищу возможности для стажировки или работы junior backend / full-stack разработчиком.
 
 ---
 
-## Почему мой профиль может быть интересен компании
+## Избранные проекты
 
-Я не ограничиваюсь только учебными CRUD-задачами и стараюсь делать проекты так, чтобы в них были видны инженерные решения:
-- продуманная структура кода, а не набор случайных файлов;
-- явная обработка ошибок;
-- разделение слоёв ответственности;
-- запуск и конфигурация без лишней магии;
-- работа с БД, API, аутентификацией и реальными сценариями;
-- деплой, CI/CD и эксплуатационная часть там, где это уместно.
-Я быстро вхожу в новую область, люблю разбираться в деталях и комфортно чувствую себя в формате "получить задачу → понять контекст → довести до рабочего результата".
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/rxritet/Trify">Trify</a></b> · планировщик путешествий<br><br>
+      <sub>Flutter-приложение для Android и web: поездки, маршруты по дням, поиск мест и синхронизация планировщика для пользователей Google.</sub><br><br>
+      <img src="https://img.shields.io/badge/Flutter-171322?style=flat-square&logo=flutter&logoColor=BDA4EE" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-171322?style=flat-square&logo=dart&logoColor=BDA4EE" alt="Dart" />
+      <img src="https://img.shields.io/badge/Firebase-171322?style=flat-square&logo=firebase&logoColor=BDA4EE" alt="Firebase" />
+    </td>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/rxritet/HabitDuel">HabitDuel</a></b> · привычки и соревнование<br><br>
+      <sub>Мобильное приложение с идеей дуэлей привычек: ежедневные отметки, статистика и геймификация. В репозитории — Flutter-клиент и Dart backend.</sub><br><br>
+      <img src="https://img.shields.io/badge/Flutter-171322?style=flat-square&logo=flutter&logoColor=BDA4EE" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-171322?style=flat-square&logo=dart&logoColor=BDA4EE" alt="Dart" />
+      <img src="https://img.shields.io/badge/PostgreSQL-171322?style=flat-square&logo=postgresql&logoColor=BDA4EE" alt="PostgreSQL" />
+    </td>
+  </tr>
+</table>
+
+---
 
 ## Технологический стек
 
-<table align="center">
+<div align="center">
+<table>
   <tr>
-    <td align="center" width="25%">
-      <h3>💻 Языки</h3>
-    </td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/Go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" />
-      <img src="https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" />
-      <img src="https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" />
-      <img src="https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white" />
-    </td>
+    <td align="center" width="33%"><b>Языки</b><br><br><img src="https://skillicons.dev/icons?i=go,ts,dart,python" alt="Go, TypeScript, Dart, Python" /></td>
+    <td align="center" width="33%"><b>Backend и данные</b><br><br><img src="https://skillicons.dev/icons?i=postgres,redis,sqlite" alt="PostgreSQL, Redis, SQLite" /></td>
+    <td align="center" width="33%"><b>Frontend и mobile</b><br><br><img src="https://skillicons.dev/icons?i=react,angular,flutter" alt="React, Angular, Flutter" /></td>
   </tr>
   <tr>
-    <td align="center">
-      <h3>⚙️ Backend & БД</h3>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Hono-E36002?style=for-the-badge&logo=hono&logoColor=white" />
-      <img src="https://img.shields.io/badge/Django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi" />
-      <img src="https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Echo-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>🎨 Frontend & Mobile</h3>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB" />
-      <img src="https://img.shields.io/badge/TailwindCSS-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=flutter&logoColor=white" />
-      <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" />
-      <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" />
-      <img src="https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white" />
-      <img src="https://img.shields.io/badge/Angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>🚀 DevOps</h3>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-      <img src="https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white" />
-      <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <h3>🔧 Инструменты</h3>
-    </td>
-    <td>
-      <img src="https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white" />
-      <img src="https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white" />
-      <img src="https://img.shields.io/badge/VS%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
-      <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-    </td>
+    <td align="center"><b>Инфраструктура</b><br><br><img src="https://skillicons.dev/icons?i=docker,nginx,linux" alt="Docker, Nginx, Linux" /></td>
+    <td align="center"><b>Облако</b><br><br><img src="https://skillicons.dev/icons?i=firebase,supabase,vercel" alt="Firebase, Supabase, Vercel" /></td>
+    <td align="center"><b>Инструменты</b><br><br><img src="https://skillicons.dev/icons?i=git,github,figma" alt="Git, GitHub, Figma" /></td>
   </tr>
 </table>
-
-## Опыт и деятельность
-
-### AlmaU — IT-отдел | Стажировка
-`Октябрь 2023 — Декабрь 2023`
-
-- Администрирование и сопровождение компьютерной инфраструктуры.
-- Учёт оборудования и работа с технической организацией рабочих мест.
-- Практика в реальной среде, где важны ответственность, аккуратность и системность.
-
-### AlmaU — Отдел коммерциализации | Стажировка
-`Февраль 2024 — Май 2024`
-
-- Верификация проектов.
-- Поддержка digital-направления подразделения.
-- Разработка сайта для университетского департамента.
-
-### Веб-безопасность — программа двойного диплома
-`AlmaU · Университетский курс`
-
-- Изучение основ в рамках учебной программы: XSS, CSRF, SQL-инъекции, OSINT.
-- Практические задания на понимание уязвимостей и принципов защиты веб-приложений.
-
----
-
-> [!TIP]
-> <details>
-> <summary><b>Что реально использую в проектах</b></summary>
->
-> <br>
->
-> **Backend**
->
-> - Go: `net/http`, CLI tooling, слоистая архитектура, явные ошибки.
-> - Python: FastAPI, Django REST Framework, ORM, миграции.
-> - TypeScript/Node: Hono, строгая типизация, Zod-валидация, Drizzle ORM.
->
-> **Data**
->
-> - PostgreSQL.
-> - SQLite.
-> - BoltDB.
->
-> **Frontend / Mobile**
->
-> - React 19, TypeScript, Tailwind CSS 4, Vite 6.
-> - Flutter.
->
-> **DevOps / Delivery**
->
-> - Docker.
-> - Vercel.
-> - nginx.
-> - systemd.
-> - rsync-deploy.
-> - Linux-based workflow.
-> - Supabase and Firebase
->
-> **Качество и инженерные практики**
->
-> - structured logging;
-> - env-based config;
-> - тестируемая архитектура;
-> - observability basics;
-> - runtime validation на границах;
-> - аккуратная работа с формой и состоянием.
->
-> **Дополнительно**
->
-> - Mage.
-> - OpenTelemetry / `slog`.
-> - Zustand.
-> - React Hook Form.
-> - Zod.
-> - Drizzle ORM.
-> - Figma.
->
-> </details>
-
-## GitHub Статистика
-
-<div align="center">
-
-<!-- Row 1: Streak (wide) + Top Langs -->
-<table border="0" cellspacing="0" cellpadding="6">
-  <tr>
-    <td align="center">
-      <img
-        src="https://github-readme-streak-stats-eight.vercel.app?user=rxritet&theme=dark&hide_border=true&background=0d1117&ring=A177F7&fire=A177F7&currStreakLabel=A177F7&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff"
-        alt="GitHub Streak"
-        height="165"
-      />
-    </td>
-    <td align="center">
-      <img
-        src="https://github-readme-stats-theta-orcin-12.vercel.app/api/top-langs/?username=rxritet&layout=compact&theme=dark&hide_border=true&bg_color=021217&title_color=A177F7&text_color=c9d1d9"
-        alt="Top Languages"
-        height="165"
-      />
-    </td>
-  </tr>
-</table>
-
 </div>
 
 ---
 
-## Roadmap 2026
+## Опыт
 
-> [!TIP]
-> <details>
-> <summary><b>Что хочу усилить в ближайшее время</b></summary>
->
-> <br>
->
-> - [x] Укрепить фундамент в Go.
-> - [x] Собрать несколько fullstack-проектов.
-> - [x] Получить опыт с REST API и backend-фреймворками.
-> - [ ] Настроить раздельный деплой на Vercel (frontend + backend serverless).
-> - [ ] Усилить production-подход в pet-projects.
-> - [ ] Добавить больше тестов и CI-сценариев в ключевые репозитории.
-> - [ ] Построить фундамент в Java: слоистая архитектура, тесты, понятный код.
-> - [ ] Сделать профиль и проекты ещё сильнее с точки зрения упаковки.
-> - [ ] Получить первую коммерческую роль разработчика.
->
-> </details>
+**AlmaU — отдел коммерциализации · стажировка**  
+<sub>Февраль 2024 — май 2024</sub>
+
+Верификация проектов, поддержка digital-направления и разработка сайта для университетского департамента.
+
+**AlmaU — IT-отдел · стажировка**  
+<sub>Октябрь 2023 — декабрь 2023</sub>
+
+Сопровождение компьютерной инфраструктуры, учёт оборудования и организация рабочих мест.
+
+Также изучал основы веб-безопасности в рамках университетской программы двойного диплома.
 
 ---
 
-## Что я ищу
-
-> [!IMPORTANT]
-> <details>
-> <summary><b>Open to Opportunities</b></summary>
->
-> <br>
->
-> Сейчас мне интересны:
->
-> - internship;
-> - junior fullstack role;
-> - junior backend role;
-> - команды, где ценятся качество кода, рост и инженерная культура.
->
-> Что я могу дать с первого этапа:
->
-> - быструю обучаемость;
-> - высокий уровень вовлечённости;
-> - дисциплину и ответственность;
-> - системный подход к задачам;
-> - готовность выполнять тестовые задания и доводить их до качественного результата.
->
-> Если вам нужен junior-разработчик, который реально любит разбираться в коде, доводить проекты до рабочего состояния и быстро расти в команде — буду рад контакту.
->
-> </details>
-
----
-
-## Контакты
+## GitHub
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radmir-abraev-186b393b0/)
-[![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rxritet)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abraevradmir2@gmail.com)
-
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=rxritet&theme=dark&hide_border=true&background=0d1117&ring=A177F7&fire=A177F7&currStreakLabel=A177F7&sideLabels=8b949e&dates=8b949e&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" height="165" />
+  <img src="https://github-readme-stats-theta-orcin-12.vercel.app/api/top-langs/?username=rxritet&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=A177F7&text_color=c9d1d9" alt="Наиболее используемые языки" height="165" />
 </div>
 
 ---
 
 <div align="center">
 
-**Open to internships, junior roles, and technical test assignments**
+**Открыт к стажировкам и junior-позициям в backend и full-stack разработке.**
 
-</div>
+[Telegram](https://t.me/rxritet) · [LinkedIn](https://www.linkedin.com/in/radmir-abraev-186b393b0/) · [Email](mailto:abraevradmir2@gmail.com)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&customColorList=0,2,4,8,30&height=100&section=footer" />
 </div>
