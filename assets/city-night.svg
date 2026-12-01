@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Radmir Abraev — Full-stack developer</title>
+  <desc id="desc">A quiet purple city at night, with lights glowing in its windows.</desc>
+  <defs>
+    <linearGradient id="sky" x2="1" y2="1"><stop stop-color="#10101c"/><stop offset="1" stop-color="#08090f"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#8063c7" stop-opacity=".28"/><stop offset="1" stop-color="#8063c7" stop-opacity="0"/></radialGradient>
+    <pattern id="windows" width="22" height="24" patternUnits="userSpaceOnUse"><rect x="5" y="6" width="5" height="7" rx="1" fill="#a790d6" opacity=".32"/></pattern>
+    <style>
+      .light { animation: pulse 4s ease-in-out infinite alternate; }
+      .light.two { animation-delay: -2s; }
+      .light.three { animation-duration: 6s; animation-delay: -3.5s; }
+      .cloud { animation: drift 18s ease-in-out infinite alternate; }
+      .beacon { animation: beacon 3s ease-in-out infinite; }
+      .car { animation: drive 12s linear infinite; }
+      .line { animation: appear 9s infinite; }
+      .line.second { animation-delay: 1.2s; }
+      .line.third { animation-delay: 2.4s; }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes pulse { from { opacity: .3 } to { opacity: .9 } }
+      @keyframes drift { from { transform: translateX(-24px) } to { transform: translateX(34px) } }
+      @keyframes beacon { 0%, 65%, 100% { opacity: .25 } 75% { opacity: 1 } }
+      @keyframes drive { 0% { transform: translateX(-70px); opacity: 0 } 5% { opacity: 1 } 90% { opacity: 1 } 100% { transform: translateX(500px); opacity: 0 } }
+      @keyframes appear { 0%, 8% { opacity: 0 } 13%, 88% { opacity: 1 } 97%, 100% { opacity: 0 } }
+      @keyframes blink { 50% { opacity: 0 } }
+      @media (prefers-reduced-motion: reduce) { .light, .car, .line, .cursor, .cloud, .beacon { animation: none; opacity: .8 } }
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="url(#sky)"/>
+  <circle cx="285" cy="155" r="200" fill="url(#glow)"/>
+  <g fill="#c1a9ef" opacity=".55"><circle cx="110" cy="70" r="1.5"/><circle cx="240" cy="54" r="1"/><circle cx="371" cy="78" r="1.5"/><circle cx="474" cy="45" r="1"/><circle cx="76" cy="133" r="1"/></g>
+  <circle cx="375" cy="102" r="24" fill="#d7c8f5" opacity=".85"/>
+  <circle cx="385" cy="94" r="24" fill="#14101f"/>
+  <g class="cloud" fill="#8f7ba9" opacity=".24"><path d="M242 95h63a8 8 0 0 0 0-16h-8a14 14 0 0 0-26-3 11 11 0 0 0-16 8h-13a5.5 5.5 0 0 0 0 11z"/></g>
+  <g fill="#1b1b30"><path d="M42 291V180h63v111zm74 0V133h74v158zm86 0V205h60v86zm74 0V158h72v133zm84 0V192h61v99zm73 0V141h75v150z"/></g>
+  <g fill="url(#windows)"><path d="M42 291V180h63v111zm74 0V133h74v158zm86 0V205h60v86zm74 0V158h72v133zm84 0V192h61v99zm73 0V141h75v150z"/></g>
+  <path d="M153 133v-20m-7 0h14M469 141v-24" stroke="#71618e" stroke-width="2"/>
+  <circle class="beacon" cx="469" cy="115" r="3" fill="#f2a1b3"/>
+  <g fill="#c9adff"><rect class="light" x="131" y="164" width="5" height="7" rx="1"/><rect class="light two" x="176" y="212" width="5" height="7" rx="1"/><rect class="light two" x="300" y="190" width="5" height="7" rx="1"/><rect class="light" x="456" y="236" width="5" height="7" rx="1"/><rect class="light two" x="65" y="236" width="5" height="7" rx="1"/></g>
+  <g fill="#d3b3ff"><rect class="light three" x="87" y="211" width="5" height="7" rx="1"/><rect class="light three" x="153" y="188" width="5" height="7" rx="1"/><rect class="light two" x="219" y="236" width="5" height="7" rx="1"/><rect class="light three" x="329" y="261" width="5" height="7" rx="1"/><rect class="light" x="395" y="211" width="5" height="7" rx="1"/><rect class="light three" x="483" y="188" width="5" height="7" rx="1"/></g>
+  <path d="M28 292h494" stroke="#655482" opacity=".6"/><path d="M80 310h386" stroke="#3c354e" opacity=".5"/>
+  <!-- A lit workspace in the city. -->
+  <rect x="299" y="220" width="20" height="16" rx="1" fill="#29223d"/>
+  <rect x="302" y="223" width="14" height="8" rx="1" fill="#aa8bda"/>
+  <path d="M309 231v2m-4 0h8" stroke="#bba4db" stroke-width="1"/>
+  <g class="car" transform="translate(0 0)">
+    <path d="M42 292h37l-4-7h-8l-4-5H52l-4 5h-6z" fill="#a28abf"/>
+    <path d="M52 285l2-3h8l2 3z" fill="#211c30"/>
+    <circle cx="50" cy="293" r="3" fill="#08090f"/><circle cx="71" cy="293" r="3" fill="#08090f"/>
+    <rect x="76" y="286" width="4" height="2" fill="#fff0bd"/>
+  </g>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="585" y="98" fill="#ad95da" font-size="14" font-weight="600" letter-spacing="3">RXRITET / DEVELOPER</text>
+    <text x="580" y="162" fill="#f3f0fa" font-size="49" font-weight="700" letter-spacing="1">RADMIR ABRAEV</text>
+    <text x="583" y="204" fill="#c3b6d6" font-size="21">Full-stack developer · Backend focus</text>
+    <rect x="583" y="224" width="490" height="101" rx="9" fill="#090a12" stroke="#453659"/>
+    <circle cx="601" cy="241" r="3" fill="#b781aa"/><circle cx="613" cy="241" r="3" fill="#c4a177"/><circle cx="625" cy="241" r="3" fill="#8cac9b"/>
+    <g font-family="Consolas, monospace" font-size="14">
+      <text class="line" x="601" y="266" fill="#bca8d9">$ whoami</text>
+      <text class="line second" x="601" y="286" fill="#e4dafa">&gt; Radmir · full-stack developer</text>
+      <text class="line third" x="601" y="306" fill="#a78cd5">&gt; building ideas into products</text>
+      <rect class="cursor" x="887" y="295" width="7" height="13" fill="#bca8d9"/>
+    </g>
+  </g>
+</svg>
