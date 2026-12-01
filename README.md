@@ -1,4 +1,4 @@
-<img src="assets/city-animated.svg" width="100%" alt="Radmir Abraev — full-stack developer with a backend focus" />
+<img src="assets/city-night.svg" width="100%" alt="Radmir Abraev — full-stack developer with a backend focus" />
 
 <div align="center">
 
