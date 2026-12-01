@@ -1,12 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&customColorList=0,2,4,8,30&height=200&section=header&text=rxritet&fontSize=80&fontAlignY=35&animation=twinkling&fontColor=fff" />
-</p>
+<img src="assets/city-banner.svg" width="100%" alt="Radmir Abraev — full-stack developer with a backend focus" />
 
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1600&color=A177F7&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B+I'm+Radmir+(rxritet);FullStack+Developer+%7C+Backend+Focus;Go+%C2%B7+TypeScript+%C2%B7+Java" alt="Typing SVG" />
 
-<br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radmir-abraev-186b393b0/)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/rxritet)
